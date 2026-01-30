@@ -1,0 +1,911 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: sans-serif; 
+}
+body{
+    background-color: #FFF0D2;
+}
+.sayt-tepasi {
+    display: flex;
+    align-items: center;
+    padding: 20px 8%;
+    
+}
+
+
+.logotip {
+    font-size: 28px;
+    font-weight: 900;
+    margin-right: 60px; 
+}
+
+.logotip span {
+    color: #ff7849;
+}
+
+
+.menyu-blok {
+    display: flex;
+    gap: 30px; 
+    margin-right: auto; 
+}
+
+.menyu-blok a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+
+.kirish-linki {
+    text-decoration: none; 
+    color: #000000;        
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+
+.ong-tomon-asboblar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.sariq-tugma {
+    background-color: #ff7849;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.konteyner {
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 40px;
+}
+
+.matn-qismi { 
+    flex: 1; 
+}
+
+.belgi {
+    background: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.matn-qismi h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.sariq { 
+    color: #ff7849; 
+}
+
+.binafsha { 
+    color: #7b61ff; 
+}
+
+.yonalish {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #7b61ff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.qora-chiziq {
+    width: 40px;
+    height: 2px;
+    background: #000;
+}
+
+.tarif {
+    color: #666;
+    margin-bottom: 35px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.tugmalar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.boshlash {
+    background: #7b61ff;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 50px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.oqish {
+    color: #7b61ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.rasm-qismi { 
+    flex: 1; 
+}
+
+.rasm-qismi img {
+    width: 100%;
+}
+
+.tugma-guruhi {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+   
+}
+
+
+button {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 35px;
+    border-radius: 50px; 
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease; 
+    display: inline-block;
+}
+
+
+.binafsha-tugma {
+    background-color: #7B61FF;
+    color: white;
+}
+
+
+.oq-tugma {
+    background-color: transparent; 
+    color: #7B61FF; 
+}
+
+
+.oq-tugma:hover {
+    background-color: #7B61FF; 
+    color: white;              
+}
+
+
+.ijtimoiy-tarmoqlar {
+    display: flex;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.tarmoq-link {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.youtube {
+     background-color: #FF4B4B;
+}
+.twitter {
+     background-color: #4BC0FF;
+}
+.facebook { 
+    background-color: #FF7849;
+}
+
+.tarmoq-link:hover {
+ transform: scale(1.1);
+ }
+
+
+
+
+.social-box {
+    display: flex;
+    gap: 12px;
+    margin: 30px 0 0 8%; 
+}
+
+.soc-item {
+    width: 38px; height: 38px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: white; text-decoration: none;
+}
+.yt {
+     background: #FF4B4B;
+     }
+.tw {
+     background: #4BC0FF;
+     }
+.fb { background: #FF7849;
+ }
+
+
+.stats-panel-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: -40px; 
+
+}
+
+.stats-card {
+    background: white;
+    display: flex;
+    gap: 60px;
+    padding: 25px 60px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+}
+
+.stat-item {
+ display: flex;
+  align-items: center;
+   gap: 15px;
+ }
+.icon-circle {
+ width: 50px; height: 50px;
+ border-radius: 50%;
+ display: flex; 
+align-items: center;
+ justify-content: center;
+ color: white; }
+.bg-green {
+ background: #2DAB44;
+ }
+.bg-orange {
+ background: #FF7244; 
+}
+.bg-pink {
+ background: #E64D66; 
+}
+
+
+
+.blog{
+    background-color: white;
+}
+.kategoriyalar-blok {
+    text-align: center;
+    padding: 60px 0 30px;
+    
+}
+
+.sarlavha {
+    font-family: 'Serif', Georgia, serif; 
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+}
+
+.kategoriya-qator {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.kat-tugma {
+    background: #FFE6DA;
+    padding: 12px 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1a1a1a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kat-tugma:hover {
+    background: #ff7849;
+    color: white;
+}
+
+
+.kurslar-blok {
+    padding: 30px 8%;
+}
+
+.kurs-konteyner {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.kurs-karta {
+    background: white;
+    width: 350px;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: 0.4s ease;
+}
+
+.karta-ichki {
+    padding: 25px;
+    position: relative;
+}
+
+.karta-tepa {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.kurs-badge {
+    background: #ffece5;
+    color: #ff7849;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.kurs-narx {
+    color: #7B61FF;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+
+.enroll-btn {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    width: calc(100% - 50px);
+    background: #FF7244;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    
+   
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+}
+
+
+.kurs-karta:hover {
+    transform: translateY(-10px);
+}
+
+.kurs-karta:hover .enroll-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kurs-karta:hover .karta-past {
+    opacity: 0;
+}
+
+.karta-past {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #bdbdbd;
+    color: #5f5f5f;
+    transition: 0.3s;
+}
+
+.muallif {
+    margin-left: auto;
+    border-radius: 50%;
+}
+
+
+.about-section {
+    padding: 80px 8%;
+    background-color: #fef6e4; 
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    justify-content: space-between;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-badge {
+    color: #ff7849;
+    font-weight: 700;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    font-family: 'Serif', Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+}
+
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+
+.bg-pink-light { background-color: #f65d7a; }
+.bg-orange-light { background-color: #ff8c4b; }
+.bg-green-light { background-color: #2dab44; }
+
+.feature-text h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+.feature-text p {
+    font-size: 14px;
+    color: #777;
+    max-width: 300px;
+}
+
+
+.btn-get-started {
+    background-color: #ff7849;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(255, 120, 73, 0.2);
+    transition: 0.3s;
+}
+
+.btn-get-started:hover {
+    transform: translateY(-3px);
+    background-color: #e66a3e;
+}
+
+
+.pricing-container {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #fff;
+}
+
+.section-heading {
+    font-size: 45px;
+    font-family: 'Serif', Georgia, serif;
+    margin-bottom: 30px;
+}
+
+
+.pricing-toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+     opacity: 0;
+      width: 0;
+       height: 0;
+     }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #333;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 20px; width: 20px;
+    left: 4px; bottom: 4px;
+    background-color: #2dab44; 
+    transition: .4s;
+    border-radius: 50%;
+}
+
+
+
+
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.price-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 40px 30px;
+    border-radius: 25px;
+    color: #fff;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.price-card:hover {
+     transform: translateY(-10px); 
+}
+
+.bg-orange {
+     background-color: #ff7849; 
+}
+.bg-pink {
+     background-color: #f65d7a; 
+}
+.bg-green {
+     background-color: #2dab44; 
+}
+
+.price-card__title {
+     font-size: 22px;
+      margin-bottom: 15px; 
+}
+.price-card__amount { font-size: 50px;
+     font-weight: 800;
+      margin-bottom: 10px; 
+    }
+.price-card__amount span {
+     font-size: 16px;
+      font-weight: 400; }
+
+.price-card__list {
+    list-style: none;
+    margin: 30px 0;
+}
+
+.price-card__list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.price-card__btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    background: #fff;
+    color: #333;
+}
+
+
+.contact-section {
+    padding: 60px 8%;
+    background-color: #fef6e4;
+}
+
+.contact-card {
+    background-color: #7b61ff;
+    padding: 60px 40px;
+    border-radius: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.contact-card h2 {
+     font-size: 40px;
+      margin-bottom: 20px; 
+    }
+.contact-card p {
+     margin-bottom: 40px;
+      opacity: 0.9; max-width: 600px;
+       margin-inline: auto; 
+}
+
+.subscribe-form {
+    background: #fff;
+    padding: 6px;
+    border-radius: 50px;
+    display: flex;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.subscribe-form input {
+    flex: 1;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    outline: none;
+    font-size: 16px;
+}
+
+.subscribe-form button {
+    background: #7b61ff;
+    color: #fff;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+.site-footer {
+    padding: 60px 8% 30px;
+    background-color: #fef6e4;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.footer-logo {
+     font-size: 26px;
+      font-weight: 900; 
+}
+.footer-logo span {
+     color: #ff7849; 
+}
+
+.footer-nav { 
+    display: flex;
+    gap: 30px; 
+}
+.footer-nav a {
+     text-decoration: none;
+      color: #555; font-weight: 500;
+}
+
+.footer-social {
+     display: flex;
+      gap: 15px; 
+}
+
+.social-icon {
+    width: 42px; height: 42px;
+    background: #7b61ff;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    color: #999;
+    font-size: 14px;
+}
+
+
+@media (max-width: 1024px) {
+    .sayt-tepasi {
+        padding: 20px 4%;
+    }
+
+    .matn-qismi h1 {
+        font-size: 42px;
+    }
+
+    .stats-card {
+        gap: 30px;
+        padding: 20px 40px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img {
+        max-width: 400px;
+    }
+
+    .feature-item {
+        justify-content: center;
+        text-align: left;
+    }
+}
+
+
+@media (max-width: 768px) {
+   
+    .sayt-tepasi {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menyu-blok {
+        margin: 0;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logotip {
+        margin-right: 0;
+    }
+
+    
+    .konteyner {
+        flex-direction: column-reverse;
+        padding: 40px 5%;
+        text-align: center;
+    }
+
+    .matn-qismi h1 {
+        font-size: 32px;
+    }
+
+    .yonalish {
+        justify-content: center;
+    }
+
+    .tugma-guruhi {
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    .ijtimoiy-tarmoqlar {
+        justify-content: center;
+    }
+
+    
+    .stats-card {
+        flex-direction: column;
+        gap: 20px;
+        width: 90%;
+        margin-top: 0;
+    }
+
+    .stats-panel-wrapper {
+        margin-top: 20px;
+    }
+
+    
+    .kategoriya-qator {
+        gap: 10px;
+    }
+
+    .kat-tugma {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .kurs-karta {
+        width: 100%; 
+        max-width: 350px;
+    }
+
+    /* Pricing */
+    .price-card {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .section-heading {
+        font-size: 32px;
+    }
+
+    .contact-card h2 {
+        font-size: 28px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        border-radius: 20px;
+        background: transparent;
+        gap: 10px;
+    }
+
+    .subscribe-form input {
+        background: white;
+        border-radius: 50px;
+    }
+
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .matn-qismi h1 {
+        font-size: 28px;
+    }
+
+    .boshlash, .sariq-tugma {
+        width: 100%;
+    }
+}
